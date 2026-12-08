@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| 🎞 Презентація | коротко, 9 слайдів, 2 хв: [PDF у цьому репозиторії](presentation.pdf) · повна, 15 слайдів, 3 хв: [онлайн](https://claude.ai/artifact/ViWBVwNwknhzJPxPpd9V4k) · [PDF](docs/presentation_full.pdf) |
+| 🎞 Презентація | 9 слайдів, 2 хв: [PDF](presentation.pdf) |
 | 🎬 Ролик-кейс, 75 с | [дивитися](https://cdn.jsdelivr.net/gh/scrvex/forge-harness@main/docs/media/mono_case.mp4) — зібрала моушн-студія, один із підпроєктів ([як](#приклад-підпроєкту--моушн-студія)) |
 | 🛒 Продукт, зроблений цією системою | [meshease.io](https://meshease.io) — плагін для Adobe Illustrator, продажі з грудня 2026 |
 | ⚙️ Як влаштована система | [Технічний стек і AI-workflow](#технічний-стек-і-ai-workflow) — на цій сторінці |
